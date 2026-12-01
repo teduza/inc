@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-engraved: "Cinzel", "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #F3EFE6;
+    color: #1A1E1B;
+    font-family: var(--font-serif);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F3EFE6;
+    color: #1A1E1B;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+}
+
+.font-engraved {
+  font-family: var(--font-engraved);
+  font-variant-numeric: lining-nums;
+}
+
+/* Soft bottom fade on transparent portrait cutout so base merges cleanly into paper */
+.portrait-base-fade {
+  -webkit-mask-image: linear-gradient(to bottom, #000000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000000 84%, transparent 100%);
+}
+
+/* Subtle vertical gallery edge labels */
+.vertical-edge-left {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.vertical-edge-right {
+  writing-mode: vertical-rl;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

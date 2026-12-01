@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+.aistudio/
+Sarkisian Inc..jpg
+src/assets/sarkisian-logo.jpg
+metadata.json
+bun.lock
