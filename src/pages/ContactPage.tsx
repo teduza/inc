@@ -84,6 +84,32 @@ export function ContactPage() {
               {t.contact.effectiveDateValue}
             </dd>
           </div>
+
+          <div className="py-7 grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-8 items-baseline">
+            <dt className="sm:col-span-4 font-mono text-xs uppercase tracking-[0.14em] text-[#4E5650]">
+              {t.contact.channelsLabel}
+            </dt>
+            <dd className="sm:col-span-8 flex flex-wrap items-center gap-x-6 gap-y-2">
+              <a
+                href={CORPORATE_RECORD.linkedinUrl}
+                target="_blank"
+                rel="me noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.14em] text-[#1F3626] hover:text-[#9B3226] border-b border-[#1F3626]/35 hover:border-[#9B3226] pb-0.5 transition-colors whitespace-nowrap"
+              >
+                <span>LinkedIn</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={CORPORATE_RECORD.instagramUrl}
+                target="_blank"
+                rel="me noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.14em] text-[#1F3626] hover:text-[#9B3226] border-b border-[#1F3626]/35 hover:border-[#9B3226] pb-0.5 transition-colors whitespace-nowrap"
+              >
+                <span>Instagram</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </dd>
+          </div>
         </dl>
 
         <p className="font-serif italic text-base text-[#4E5650] leading-relaxed">

@@ -188,7 +188,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </div>
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs font-mono text-[#4E5650]">
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
                 <a
                   href={`mailto:${CORPORATE_RECORD.email}`}
                   className="text-[#1F3626] hover:text-[#9B3226] transition-colors"
@@ -203,6 +203,24 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   className="text-[#4E5650] hover:text-[#1F3626] transition-colors tracking-[0.1em] uppercase"
                 >
                   {t.footer.corpNo}
+                </a>
+                <span aria-hidden="true" className="text-[#CFC9B8]">·</span>
+                <a
+                  href={CORPORATE_RECORD.linkedinUrl}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="text-[#4E5650] hover:text-[#1F3626] transition-colors tracking-[0.1em] uppercase"
+                >
+                  LinkedIn
+                </a>
+                <span aria-hidden="true" className="text-[#CFC9B8]">·</span>
+                <a
+                  href={CORPORATE_RECORD.instagramUrl}
+                  target="_blank"
+                  rel="me noopener noreferrer"
+                  className="text-[#4E5650] hover:text-[#1F3626] transition-colors tracking-[0.1em] uppercase"
+                >
+                  Instagram
                 </a>
               </div>
               <span className="tracking-[0.12em] uppercase">{t.footer.copyright}</span>

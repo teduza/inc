@@ -7,6 +7,8 @@ export const CORPORATE_RECORD = {
   email: 'info@sarkisian-inc.us',
   sosUrl:
     'https://sos.iowa.gov/search/business/summary.aspx?q=aiL78IkjWAncQ9of8ygdn8hb5g2xQmeTsg2HqXsZ22bnduBAJiG_f6Kx0D84EGMhtWV6fjYS6vPq45r2y6BadcByqX0S2_bjvk3ZEyRm72LhHFpaDVJ12iQI2LrDof9sQGuhYWz0_e86vR6IJozbz5KEsI07NxfW6Dh0T8vj-kUKr2GOhdoHWCl_bDG8yMkhmU3xxe2_toDMTslSEvGcwE-VLqowM-fqWLpZK5C8WWqBBPzavselZk7NuGjfZfALPzwn_N0YFw14f2JEiXqHFP9gRSYdsatY9p8OdF2L5-I6zxceqs4zUAdXZzBFyZkpU95CgOqDDN8JO0DoS9vIWF4TO57DyyuPmPvVZIvqKbZQT1mR9En6K5siVp_NxapsgrSJHMYlPzf_mru3FyqGyA2',
+  linkedinUrl: 'https://www.linkedin.com/company/sarkisian-inc/',
+  instagramUrl: 'https://www.instagram.com/sarkisian_inc/',
 } as const;
 
 export const FOUNDER_IDENTITY = {
@@ -101,6 +103,7 @@ export interface TranslationContent {
     effectiveDateLabel: string;
     effectiveDateValue: string;
     registryLink: string;
+    channelsLabel: string;
     note: string;
   };
   footer: {
@@ -250,6 +253,7 @@ export const translations: Record<Language, TranslationContent> = {
       effectiveDateLabel: 'Effective Date',
       effectiveDateValue: 'November 26, 2026 (11/26/2026)',
       registryLink: 'Verify at Iowa Secretary of State',
+      channelsLabel: 'Official Channels',
       note: 'All inquiries regarding partnerships, intellectual property licensing, or press are reviewed directly by the Executive Desk.',
     },
     footer: {
@@ -397,6 +401,7 @@ export const translations: Record<Language, TranslationContent> = {
       effectiveDateLabel: 'Дата вступления в силу',
       effectiveDateValue: '26 ноября 2026 г. (11/26/2026)',
       registryLink: 'Проверить в реестре Iowa Secretary of State',
+      channelsLabel: 'Официальные каналы',
       note: 'Все запросы по вопросам партнёрства, лицензирования интеллектуальной собственности и прессы рассматриваются Офисом президента.',
     },
     footer: {
