@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://sarkisian-inc.us/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/sarkisian-inc-logo.png</image:loc>
+      <image:title>Sarkisian Inc. Official Corporate Emblem and Logo</image:title>
+      <image:caption>Official corporate logo of SARKISIAN INC., State of Iowa, USA</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/aleksandr-sarkisian.png</image:loc>
+      <image:title>Aleksandr Sarkisian</image:title>
+      <image:caption>Aleksandr Sarkisian, Founder and President of SARKISIAN INC.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sarkisian-inc.us/founder.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/founder.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/founder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/founder.html" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/aleksandr-sarkisian.png</image:loc>
+      <image:title>Aleksandr Sarkisian — Founder | Sarkisian Inc.</image:title>
+      <image:caption>Aleksandr Sarkisian, Founder, President &amp; Director of SARKISIAN INC.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/sarkisian-inc-logo.png</image:loc>
+      <image:title>Sarkisian Inc. Corporate Emblem</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sarkisian-inc.us/contact.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/contact.html" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/sarkisian-inc-logo.png</image:loc>
+      <image:title>Sarkisian Inc. Corporate Emblem</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sarkisian-inc.us/ru/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/ru/sarkisian-inc-logo.png</image:loc>
+      <image:title>Официальный логотип Sarkisian Inc.</image:title>
+      <image:caption>Официальный логотип и эмблема американской корпорации SARKISIAN INC.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/ru/sarkisian-aleksandr-davidovich.png</image:loc>
+      <image:title>Саркисян Александр Давидович</image:title>
+      <image:caption>Саркисян Александр Давидович — основатель и президент SARKISIAN INC.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sarkisian-inc.us/ru/founder.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/founder.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/founder.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/founder.html" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/ru/sarkisian-aleksandr-davidovich.png</image:loc>
+      <image:title>Саркисян Александр Давидович — Основатель | Sarkisian Inc.</image:title>
+      <image:caption>Саркисян Александр Давидович — основатель, президент и директор SARKISIAN INC.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/ru/sarkisian-inc-logo.png</image:loc>
+      <image:title>Логотип Sarkisian Inc.</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://sarkisian-inc.us/ru/contact.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sarkisian-inc.us/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://sarkisian-inc.us/ru/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sarkisian-inc.us/contact.html" />
+    <image:image>
+      <image:loc>https://sarkisian-inc.us/ru/sarkisian-inc-logo.png</image:loc>
+      <image:title>Логотип Sarkisian Inc.</image:title>
+    </image:image>
+  </url>
+</urlset>
