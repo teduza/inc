@@ -68,11 +68,11 @@ export function buildHref(targetPage: PageKey, targetLang: Language): string {
     case 'home':
       return targetLang === 'ru' ? `${base}/ru/` : `${base}/`;
     case 'divisions':
-      return `${base}${langPrefix}/divisions.html`;
+      return `${base}${langPrefix}/divisions/`;
     case 'founder':
-      return `${base}${langPrefix}/founder.html`;
+      return `${base}${langPrefix}/founder/`;
     case 'contact':
-      return `${base}${langPrefix}/contact.html`;
+      return `${base}${langPrefix}/contact/`;
   }
 }
 

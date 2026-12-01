@@ -15,12 +15,12 @@ function injectCanonicalAndHreflangPlugin(): Plugin {
         const isRu = file.includes('/ru/');
         let enUrl = `${SITE_ORIGIN}/`;
         let ruUrl = `${SITE_ORIGIN}/ru/`;
-        if (file.endsWith('/founder.html')) {
-          enUrl = `${SITE_ORIGIN}/founder.html`;
-          ruUrl = `${SITE_ORIGIN}/ru/founder.html`;
-        } else if (file.endsWith('/contact.html')) {
-          enUrl = `${SITE_ORIGIN}/contact.html`;
-          ruUrl = `${SITE_ORIGIN}/ru/contact.html`;
+        if (file.endsWith('/founder/index.html')) {
+          enUrl = `${SITE_ORIGIN}/founder/`;
+          ruUrl = `${SITE_ORIGIN}/ru/founder/`;
+        } else if (file.endsWith('/contact/index.html')) {
+          enUrl = `${SITE_ORIGIN}/contact/`;
+          ruUrl = `${SITE_ORIGIN}/ru/contact/`;
         }
         const canonicalUrl = isRu ? ruUrl : enUrl;
         const tags = [
@@ -43,11 +43,11 @@ export default defineConfig(() => {
       rollupOptions: {
         input: {
           main: path.resolve(__dirname, 'index.html'),
-          founder: path.resolve(__dirname, 'founder.html'),
-          contact: path.resolve(__dirname, 'contact.html'),
+          founder: path.resolve(__dirname, 'founder/index.html'),
+          contact: path.resolve(__dirname, 'contact/index.html'),
           ruMain: path.resolve(__dirname, 'ru/index.html'),
-          ruFounder: path.resolve(__dirname, 'ru/founder.html'),
-          ruContact: path.resolve(__dirname, 'ru/contact.html'),
+          ruFounder: path.resolve(__dirname, 'ru/founder/index.html'),
+          ruContact: path.resolve(__dirname, 'ru/contact/index.html'),
         },
       },
     },
