@@ -60,19 +60,8 @@ export function ContactPage() {
             <dt className="sm:col-span-4 font-mono text-xs uppercase tracking-[0.14em] text-[#4E5650]">
               {t.contact.corpNoLabel}
             </dt>
-            <dd className="sm:col-span-8 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-              <span className="font-serif text-lg text-[#1A1E1B]">
-                {t.contact.corpNoValue}
-              </span>
-              <a
-                href={CORPORATE_RECORD.sosUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.14em] text-[#1F3626] hover:text-[#9B3226] border-b border-[#1F3626]/35 hover:border-[#9B3226] pb-0.5 transition-colors whitespace-nowrap"
-              >
-                <span>{t.contact.registryLink}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
+            <dd className="sm:col-span-8 font-serif text-lg text-[#1A1E1B]">
+              {t.contact.corpNoValue}
             </dd>
           </div>
 

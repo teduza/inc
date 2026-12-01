@@ -196,14 +196,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   {CORPORATE_RECORD.email}
                 </a>
                 <span aria-hidden="true" className="text-[#CFC9B8]">·</span>
-                <a
-                  href={CORPORATE_RECORD.sosUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#4E5650] hover:text-[#1F3626] transition-colors tracking-[0.1em] uppercase"
-                >
+                <span className="text-[#4E5650] tracking-[0.1em] uppercase">
                   {t.footer.corpNo}
-                </a>
+                </span>
                 <span aria-hidden="true" className="text-[#CFC9B8]">·</span>
                 <a
                   href={CORPORATE_RECORD.linkedinUrl}

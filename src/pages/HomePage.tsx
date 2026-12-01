@@ -1,8 +1,7 @@
 import React from 'react';
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useLanguage } from '../i18n/LanguageContext';
-import { CORPORATE_RECORD } from '../i18n/translations';
 import { CorporateEmblem } from '../components/BanknoteOrnament';
 
 const EASE_LUXURY = [0.16, 1, 0.3, 1] as const;
@@ -114,19 +113,10 @@ export function HomePage() {
           <p className="font-serif text-base sm:text-lg leading-[1.8] text-[#4E5650]">
             {t.home.overviewBody}
           </p>
-          <div className="pt-4 border-t border-[#CFC9B8]/70 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-xs font-mono">
+          <div className="pt-4 border-t border-[#CFC9B8]/70 text-xs font-mono">
             <span className="uppercase tracking-[0.12em] text-[#4E5650]">
               {t.home.corpFilingMeta}
             </span>
-            <a
-              href={CORPORATE_RECORD.sosUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 uppercase tracking-[0.14em] text-[#1F3626] hover:text-[#9B3226] transition-colors whitespace-nowrap"
-            >
-              <span>{t.home.registryLink}</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
           </div>
         </div>
       </motion.section>

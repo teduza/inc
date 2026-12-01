@@ -5,8 +5,6 @@ export const CORPORATE_RECORD = {
   corpNo: '895417',
   effectiveDate: '11/26/2026',
   email: 'info@sarkisian-inc.us',
-  sosUrl:
-    'https://sos.iowa.gov/search/business/summary.aspx?q=aiL78IkjWAncQ9of8ygdn8hb5g2xQmeTsg2HqXsZ22bnduBAJiG_f6Kx0D84EGMhtWV6fjYS6vPq45r2y6BadcByqX0S2_bjvk3ZEyRm72LhHFpaDVJ12iQI2LrDof9sQGuhYWz0_e86vR6IJozbz5KEsI07NxfW6Dh0T8vj-kUKr2GOhdoHWCl_bDG8yMkhmU3xxe2_toDMTslSEvGcwE-VLqowM-fqWLpZK5C8WWqBBPzavselZk7NuGjfZfALPzwn_N0YFw14f2JEiXqHFP9gRSYdsatY9p8OdF2L5-I6zxceqs4zUAdXZzBFyZkpU95CgOqDDN8JO0DoS9vIWF4TO57DyyuPmPvVZIvqKbZQT1mR9En6K5siVp_NxapsgrSJHMYlPzf_mru3FyqGyA2',
   linkedinUrl: 'https://www.linkedin.com/company/sarkisian-inc/',
   instagramUrl: 'https://www.instagram.com/sarkisian_inc/',
 } as const;
@@ -47,7 +45,6 @@ export interface TranslationContent {
     overviewTitle: string;
     overviewBody: string;
     corpFilingMeta: string;
-    registryLink: string;
     divisionsKicker: string;
     divisions: Array<{
       roman: string;
@@ -102,7 +99,6 @@ export interface TranslationContent {
     corpNoValue: string;
     effectiveDateLabel: string;
     effectiveDateValue: string;
-    registryLink: string;
     channelsLabel: string;
     note: string;
   };
@@ -147,7 +143,6 @@ export const translations: Record<Language, TranslationContent> = {
       overviewBody:
         'SARKISIAN INC. is an independent American innovation, applied software engineering, and intellectual property holding corporation incorporated in the State of Iowa. Free from external syndicate pressure, the enterprise builds technical systems, protects patents, and incubates enduring ventures.',
       corpFilingMeta: 'Iowa Corp No. 895417 · Effective 11/26/2026',
-      registryLink: 'Iowa Secretary of State',
       divisionsKicker: 'Operating Structure',
       divisions: [
         {
@@ -252,7 +247,6 @@ export const translations: Record<Language, TranslationContent> = {
       corpNoValue: 'Corp No. 895417',
       effectiveDateLabel: 'Effective Date',
       effectiveDateValue: 'November 26, 2026 (11/26/2026)',
-      registryLink: 'Verify at Iowa Secretary of State',
       channelsLabel: 'Official Channels',
       note: 'All inquiries regarding partnerships, intellectual property licensing, or press are reviewed directly by the Executive Desk.',
     },
@@ -295,7 +289,6 @@ export const translations: Record<Language, TranslationContent> = {
       overviewBody:
         'SARKISIAN INC. — независимая американская корпорация в области прикладной инженерии, разработки программного обеспечения и управления интеллектуальной собственностью, учреждённая в штате Айова. Свободная от давления внешних синдикатов, компания создаёт технологические системы, защищает патенты и развивает собственные проекты.',
       corpFilingMeta: 'Iowa Corp No. 895417 · В силе с 11/26/2026',
-      registryLink: 'Реестр штата Айова (SOS)',
       divisionsKicker: 'Структура',
       divisions: [
         {
@@ -400,7 +393,6 @@ export const translations: Record<Language, TranslationContent> = {
       corpNoValue: 'Corp No. 895417',
       effectiveDateLabel: 'Дата вступления в силу',
       effectiveDateValue: '26 ноября 2026 г. (11/26/2026)',
-      registryLink: 'Проверить в реестре Iowa Secretary of State',
       channelsLabel: 'Официальные каналы',
       note: 'Все запросы по вопросам партнёрства, лицензирования интеллектуальной собственности и прессы рассматриваются Офисом президента.',
     },
